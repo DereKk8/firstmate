@@ -21,6 +21,8 @@ Measure that script through the focused Git Bash runner rather than a portable s
 A timed-out shard may upload no artifact, so a complete green run is what keeps the slowest scripts measured in the shard that needs them most.
 Rows for scripts that exist only in the DereKk8 fork, such as `tests/fm-zt-review.test.sh`, use the slowest successful `duration_ms` from the fork's green Ubuntu CI runs [44384950614](https://github.com/DereKk8/firstmate/actions/runs/44384950614) and [43649288714](https://github.com/DereKk8/firstmate/actions/runs/43649288714), because canonical upstream CI never runs them.
 
+Rows for upstream scripts added after that refresh, such as `tests/fm-pi-bash-timeout.test.sh` and `tests/fm-watch-beacon-progress.test.sh`, use the slowest successful `duration_ms` from green main CI runs [46535370927](https://github.com/kunchenguid/firstmate/actions/runs/46535370927) and [46497412952](https://github.com/kunchenguid/firstmate/actions/runs/46497412952).
+
 ## Parallel lanes
 
 The two parallel lanes use longest-processing-time assignment over the committed hints.

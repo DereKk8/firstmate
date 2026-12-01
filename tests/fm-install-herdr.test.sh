@@ -56,13 +56,13 @@ chmod +x "$TH_BIN/uname" "$TH_BIN/curl"
 code=0
 FM_CURL_URL_LOG="$TH_TMP/url" PATH="$TH_BIN:$PATH" RUNNER_TEMP="$TH_TMP" \
   bash "$ROOT/bin/fm-install-treehouse.sh" "$TH_TMP/dest" 2>"$TH_TMP/err" || code=$?
-[ "$(cat "$TH_TMP/url" 2>/dev/null)" = "https://github.com/kunchenguid/treehouse/releases/download/v2.0.1/treehouse-v2.0.1-linux-amd64.tar.gz" ] ||
-  fail "treehouse installer requested '$(cat "$TH_TMP/url" 2>/dev/null)', not the pinned 2.0.1 linux-amd64 asset: $(cat "$TH_TMP/err")"
+[ "$(cat "$TH_TMP/url" 2>/dev/null)" = "https://github.com/kunchenguid/treehouse/releases/download/v3.1.8/treehouse-v3.1.8-linux-amd64.tar.gz" ] ||
+  fail "treehouse installer requested '$(cat "$TH_TMP/url" 2>/dev/null)', not the pinned 3.1.8 linux-amd64 asset: $(cat "$TH_TMP/err")"
 [ "$code" -ne 0 ] || fail "treehouse installer accepted an asset whose SHA-256 does not match the pin"
 grep -q 'checksum mismatch' "$TH_TMP/err" ||
   fail "treehouse installer failed for a reason other than the checksum pin: $(cat "$TH_TMP/err")"
 [ ! -e "$TH_TMP/dest/treehouse" ] || fail "treehouse installer installed a binary with a mismatched checksum"
-pass "treehouse installer requests the pinned 2.0.1 asset and refuses a checksum mismatch"
+pass "treehouse installer requests the pinned 3.1.8 asset and refuses a checksum mismatch"
 
 # Stateful herdr stub: `session list --json` prints $HERDR_STATE/sessions.json,
 # `session delete` removes the named session, and every call is logged. When
