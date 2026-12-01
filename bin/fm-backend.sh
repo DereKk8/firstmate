@@ -1196,11 +1196,13 @@ fm_backend_meta_index_lookup() {  # <target> <state-dir> [any]
   done
   [ -n "$meta" ] || return 1
   # A scan returns the first matching meta, so an earlier meta created or
-  # rewritten since the build could beat the cached one: scan instead.
+  # rewritten since the build could beat the cached one: scan instead. File
+  # timestamps are coarse, so a meta written just after the build can share
+  # the stamp's mtime: only a meta strictly older than the stamp is trusted.
   [ -n "$FM_BACKEND_META_INDEX_STAMP" ] || return 1
   for entry in "$state"/*.meta; do
     [ "$entry" != "$meta" ] || break
-    [ ! "$entry" -nt "$FM_BACKEND_META_INDEX_STAMP" ] || return 1
+    [ "$entry" -ot "$FM_BACKEND_META_INDEX_STAMP" ] || return 1
   done
   fm_meta_last_target_fields "$meta" || return 1
   [ "$FM_META_LAST_WINDOW" = "$target" ] || [ "$FM_META_LAST_TERMINAL" = "$target" ] \
