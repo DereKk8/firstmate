@@ -2,33 +2,35 @@
 
 ## Integration shape
 
-This branch's merge of `upstream/main` is `7aecb4516604286e414e36d48ce7c6714d24119a`.
-The first parent is `3506383390391514d1a19cecd5f2457cd35cdd81`, which carries 180 fork commits that are not on upstream.
-The second parent is `1aa2a21ec35e2d0644ac836b7b5d3cb36669ef33`, which carries the 45 upstream commits this merge integrates.
-A later commit, `205f6328eb9bbec1756f10552c54cabb4ba3ab39`, writes the brief's PR title and description conventions only for deliveries that open a pull request, so a `forge=gerrit` or `forge=external` brief no longer receives PR rules that contradict its Definition of done.
+This branch's merge of `upstream/main` is `d7c9a511539f839cd7f434d4e9f3155e820206ce`.
+The first parent is `65905b3a94d80b55293aa28bfdbcf2161c4fb046`, which carries 219 fork commits that are not on upstream.
+The second parent is `8bfcc8832d002f6d864d0ecd1454b2ee41f96808`, which carries the 45 upstream commits this merge integrates.
 No named content was restored after the merge.
 Each loss below was already present at the merge-base and unchanged on the fork, then removed or replaced on `upstream/main`.
+The fork did change `bin/fm-bootstrap.sh` after the merge-base, but none of those changes touch the Treehouse lease probe.
 
 ## Merge content check
 
-`git diff-tree --check -m -r --no-commit-id 7aecb4516604286e414e36d48ce7c6714d24119a` exited 0.
+`git diff-tree --check -m -r --no-commit-id d7c9a511539f839cd7f434d4e9f3155e820206ce` exited 0.
 
-A bare `bin/fm-merge-content-check.sh 7aecb4516604286e414e36d48ce7c6714d24119a` exits 1 and lists the paths below.
+A bare `bin/fm-merge-content-check.sh d7c9a511539f839cd7f434d4e9f3155e820206ce` exits 1 and lists the paths below.
 The same command exits 0 with one `--allow` and one one-line `--reason` per path:
 
 ```
-bin/fm-merge-content-check.sh 7aecb4516604286e414e36d48ce7c6714d24119a \
-  --allow bin/fm-cursor-lib.sh --reason "Upstream replaced fm_cursor_probe_is_cursor with fm_cursor_help_marks_cursor and a bounded launch-verification probe through bin/fm-timeout-lib.sh." \
-  --allow docs/pi-supervision-branch.md --reason "Upstream renamed the heading to 'Cleanup after task completion' when branch cleanup guidance grew to cover completed scouts." \
-  --allow tests/fm-kimi-harness.test.sh --reason "Upstream replaced the local ai_trailer_hooks_prefix helper with the shared fm_test_launch_git_prefix when hook installation began preserving inherited Git config." \
-  --allow tests/fm-pi-primary-types.test.sh --reason "Upstream inlined the cleanup function into its EXIT trap when the typecheck began covering Pi 1.1.0 and 1.2.0." \
-  --allow tests/fm-spawn-dispatch-profile.test.sh --reason "Upstream replaced the local ai_trailer_hooks_prefix helper with the shared fm_test_launch_git_prefix when hook installation began preserving inherited Git config."
+bin/fm-merge-content-check.sh d7c9a511539f839cd7f434d4e9f3155e820206ce \
+  --allow .agents/skills/quota-array-dispatch/SKILL.md --reason "Upstream #8457 replaced the Claude-only section with '## Declared account lists' covering Claude and Codex account lists." \
+  --allow bin/fm-bootstrap.sh --reason "Upstream #8718 replaced treehouse_supports_lease with treehouse_supports_required_flags, which also requires --root support." \
+  --allow bin/fm-pr-check.sh --reason "Upstream #8786 changed pr_check_reported_url's body from a brace group to a subshell; the function is still defined." \
+  --allow bin/fm-worker-account-lib.sh --reason "Upstream #8457 replaced fm_worker_account_claude_shed with the harness-generic fm_worker_account_shed." \
+  --allow tests/fm-codex-stop-park.test.sh --reason "Upstream #8174 replaced the test with test_version_gate_selects_supported_numeric_releases when the gate began accepting newer Codex releases." \
+  --allow tests/fm-session-start.test.sh --reason "Upstream #8554 replaced the test with test_reemit_fits_the_hook_output_cap_and_points_to_bulky_sections when the re-emit moved under the hook output cap."
 ```
 
 | Path | Named content | Disposition |
 | --- | --- | --- |
-| `bin/fm-cursor-lib.sh` | `fm_cursor_probe_is_cursor` | Upstream replacement: `fm_cursor_help_marks_cursor` plus bounded launch verification. |
-| `docs/pi-supervision-branch.md` | `### Cleanup after a landed pull request` | Upstream rename to `### Cleanup after task completion`. |
-| `tests/fm-kimi-harness.test.sh` | `ai_trailer_hooks_prefix` | Upstream replacement by the shared `fm_test_launch_git_prefix`. |
-| `tests/fm-pi-primary-types.test.sh` | `cleanup` | Upstream inlined the function into its `EXIT` trap. |
-| `tests/fm-spawn-dispatch-profile.test.sh` | `ai_trailer_hooks_prefix` | Upstream replacement by the shared `fm_test_launch_git_prefix`. |
+| `.agents/skills/quota-array-dispatch/SKILL.md` | `## Claude account list` | Upstream replacement: `## Declared account lists` (#8457). |
+| `bin/fm-bootstrap.sh` | `treehouse_supports_lease` | Upstream replacement: `treehouse_supports_required_flags` (#8718). |
+| `bin/fm-pr-check.sh` | `pr_check_reported_url` | Still defined; upstream changed its body to a subshell (#8786), which the checker does not detect. |
+| `bin/fm-worker-account-lib.sh` | `fm_worker_account_claude_shed` | Upstream replacement: `fm_worker_account_shed` and `fm_worker_account_shed_vars` (#8457). |
+| `tests/fm-codex-stop-park.test.sh` | `test_version_gate_selects_only_the_verified_cli` | Upstream replacement: `test_version_gate_selects_supported_numeric_releases` (#8174). |
+| `tests/fm-session-start.test.sh` | `test_reemit_cue_survives_the_hook_output_preview` | Upstream replacement: `test_reemit_fits_the_hook_output_cap_and_points_to_bulky_sections` (#8554). |
