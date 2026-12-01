@@ -9,6 +9,8 @@
 # parent measurements, pending a refresh from green CI.
 # Fork-only rows (scripts absent upstream) are the slowest successful samples
 # from this fork's green Ubuntu CI runs 44384950614 and 43649288714.
+# Rows for upstream scripts added after that refresh are the slowest successful
+# samples from upstream green main CI runs 46535370927 and 46497412952.
 path	duration_ms
 tests/fm-afk-contract.test.sh	13161
 tests/fm-afk-inject-e2e.test.sh	41468
@@ -93,6 +95,7 @@ tests/fm-claude-stop-autoarm.test.sh	95848
 tests/fm-claude-tool-exclude-live.test.sh	188
 tests/fm-claude-trust.test.sh	14646
 tests/fm-cmux-claude-composer-live-e2e.test.sh	219
+tests/fm-codex-account-quota.test.sh	447
 tests/fm-codex-continuity-live-e2e.test.sh	188
 tests/fm-codex-hook-layer-live-e2e.test.sh	218
 tests/fm-codex-stop-park.test.sh	32735
@@ -197,6 +200,7 @@ tests/fm-parent-channel-scan-exclusion.test.sh	4468
 tests/fm-park.test.sh	81463
 tests/fm-peek-remote.test.sh	1715
 tests/fm-pending-reply.test.sh	59906
+tests/fm-pi-bash-timeout.test.sh	262
 tests/fm-pi-branch-extension.test.sh	107195
 tests/fm-pi-branch-live-e2e.test.sh	168
 tests/fm-pi-branch-responsiveness-live-e2e.test.sh	13080
@@ -212,6 +216,8 @@ tests/fm-polytoken-harness.test.sh	27192
 tests/fm-polytoken-signals-live-e2e.test.sh	172
 tests/fm-pr-check-security.test.sh	679162
 tests/fm-pr-check.test.sh	2353
+tests/fm-pr-follow-live-e2e.test.sh	10390
+tests/fm-pr-follow.test.sh	6188
 tests/fm-pr-health.test.sh	73121
 tests/fm-pr-merge.test.sh	555109
 tests/fm-pr-reviewers.test.sh	411
@@ -294,6 +300,7 @@ tests/fm-spawn-manual-pr-text.test.sh	8446
 tests/fm-spawn-orca-worktree.test.sh	59730
 tests/fm-spawn-pool-base-freshen.test.sh	170365
 tests/fm-spawn-readiness.test.sh	2546
+tests/fm-spawn-secondmate-pool.test.sh	3798
 tests/fm-spawn-worktree-settle.test.sh	12233
 tests/fm-startup-growth-check.test.sh	6029
 tests/fm-startup-memory-budget.test.sh	11138
@@ -348,8 +355,10 @@ tests/fm-wake-queue.test.sh	217334
 tests/fm-warm-compact-herdr-live-e2e.test.sh	253
 tests/fm-warm-compact.test.sh	562
 tests/fm-watch-arm.test.sh	313703
+tests/fm-watch-beacon-progress.test.sh	42136
 tests/fm-watch-checkpoint.test.sh	25895
 tests/fm-watch-inbox-meta.test.sh	516
+tests/fm-watch-meta-index.test.sh	2565
 tests/fm-watch-open-decisions.test.sh	16297
 tests/fm-watch-recovery-loop.test.sh	61495
 tests/fm-watch-triage-busy.test.sh	450000
