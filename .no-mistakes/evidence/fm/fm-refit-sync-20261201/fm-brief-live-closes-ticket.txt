@@ -1,0 +1,21 @@
+$ FM_HOME=$LAB FM_BRIEF_TICKET=ENG-42 bin/fm-brief.sh fix-login acme --mode no-mistakes --closes 8504
+scaffolded: ~/.cache/tmp/fm-lab.iuX7Oe/data/fix-login/brief.md (ship, mode=no-mistakes; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+--- brief lines mentioning branch / closes:
+22:1. First action: create your branch: `git checkout -b feature/ENG-42-fix-login --`
+111:For PR-based delivery, the PR description must include a `## How to test` section and `Closes #{issue}`.
+114:Delivery contract: mode=no-mistakes closes=8504
+120:This task closes issue #8504: pass `--closes 8504` on every `no-mistakes axi run` that starts a run, including a new run after a failed or cancelled one, because a run started without it drops the closing reference from the PR body.
+
+$ ... --closes 0  (adversarial: invalid issue)
+error: fm-brief.sh --closes: closes '0' is not a positive issue number
+exit=1
+
+$ ... --scout --closes 5  (adversarial: closes on scout)
+error: --closes applies only to ship briefs; a scout publishes nothing and a charter is not a delivery contract
+exit=1
+
+$ ... without --closes (no closes text expected)
+exit=0
+22:1. First action: create your branch: `git checkout -b feature/ENG-43-no-close --`
+0

@@ -1,0 +1,4 @@
+$ bin/fm-test-run.sh --check-coverage
+FM_TEST_COVERAGE ok total=362 parallel=27 parallel_max_ms=1243475 parallel_imbalance_ms=213 parallel_unhinted=0 serial=319 serial_shards=19 serial_unhinted=0 serial_max_ms=940120 serial_budget_ms=900000 herdr=16
+exit=0
+shard 1 holds only: tests/fm-remote-secondmate-lifecycle-e2e.test.sh (indivisible single suite above target is allowed)

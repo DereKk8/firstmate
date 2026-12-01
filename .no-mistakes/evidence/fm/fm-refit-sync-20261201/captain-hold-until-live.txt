@@ -1,0 +1,25 @@
+$ fm-captain-hold.sh hold later-call --title "Revisit plan" --reason "captain deferred" --repo sample --until 2027-01-15
+later-call
+exit=0
+$ fm-captain-hold.sh hold now-call --title "Decide cut" --reason "captain cut choice" --repo sample
+now-call
+exit=0
+$ fm-captain-hold.sh hold bad --title Bad --reason "captain choice" --until 2027-1-5   (adversarial)
+fm-captain-hold: --until must be a YYYY-MM-DD date: 2027-1-5
+exit=1
+--- backlog.md:
+## In flight
+
+## Queued
+- [ ] later-call - Revisit plan (repo: sample) (kind: captain) (since 2026-12-01) (hold: fm-hold-v1:Y2FwdGFpbiBkZWZlcnJlZA==) (hold-kind: captain) (hold-until: 2027-01-15)
+  Captain hold set: 2026-12-01T16:02:01Z
+- [ ] now-call - Decide cut (repo: sample) (kind: captain) (since 2026-12-01) (hold: fm-hold-v1:Y2FwdGFpbiBjdXQgY2hvaWNl) (hold-kind: captain)
+  Captain hold set: 2026-12-01T16:02:02Z
+## Done
+--- fm-fleet-snapshot.sh --json at 2026-12-01T12:00:00Z (id, captain_actionable, hold_until):
+{"id":"later-call","captain_actionable":false,"hold_until":"2027-01-15"}
+{"id":"now-call","captain_actionable":true,"hold_until":null}
+--- fm-fleet-snapshot.sh --json at 2027-01-15T12:00:00Z (id, captain_actionable, hold_until):
+{"id":"later-call","captain_actionable":true,"hold_until":"2027-01-15"}
+{"id":"now-call","captain_actionable":false,"hold_until":null}
+note: now-call is not actionable at 2027-01-15 because it is an undated hold 45 days old -> hold_bucket 'aged' (FM_SNAPSHOT_UNDATED_HOLD_AGE_DAYS default 14), a documented rule already in base.

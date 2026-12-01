@@ -1,0 +1,4 @@
+ok - a slow cycle keeps the beacon under the grace and the guard quiet (max age 1s)
+ok - a watcher stuck inside one step still goes stale and reads down (max age 12s)
+ok - zero checkpoint preserves cycle-top-only beacon writes
+ok - all watcher beacon progress tests passed
