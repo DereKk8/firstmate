@@ -72,7 +72,7 @@ Du sprichst mit dem First Mate, und er übernimmt die Koordination.
 ## Worauf firstmate zugreift
 
 - Der First Mate liest deine Projekte; Crewmitglieder nehmen Änderungen vor, jeweils in einem Worktree.
-- Er führt Pull Requests nie ohne deine Zustimmung zusammen, außer du aktivierst `+yolo` für das jeweilige Projekt.
+- Er führt Pull Requests nie ohne deine Zustimmung zusammen, außer du aktivierst `+yolo` für das jeweilige Projekt oder erteilst `/autopilot`.
 - Standardmäßig läuft alles auf deinem Rechner mit den Agenten und Abonnements, die du bereits nutzt.
 
 Du musst keine App installieren: Das Repository ist das Produkt, ein Ordner mit Anweisungen, Skills und Skripten, denen dein Agent folgt.

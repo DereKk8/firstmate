@@ -72,7 +72,7 @@ Bạn trao đổi với thuyền phó, còn thuyền phó lo việc điều ph�
 ## Phạm vi truy cập
 
 - Thuyền phó đọc các dự án của bạn; các thành viên thực hiện thay đổi trong cây làm việc riêng.
-- Công cụ không hợp nhất pull request khi chưa được bạn cho phép, trừ khi bạn bật `+yolo` cho dự án đó.
+- Công cụ không hợp nhất pull request khi chưa được bạn cho phép, trừ khi bạn bật `+yolo` cho dự án đó hoặc cấp quyền `/autopilot`.
 - Theo mặc định, mọi thứ chạy trên máy của bạn với các tác nhân và gói thuê bao bạn đã có.
 
 Không cần cài ứng dụng: kho mã này chính là sản phẩm, một thư mục chứa hướng dẫn, kỹ năng và tập lệnh để tác nhân của bạn làm theo.

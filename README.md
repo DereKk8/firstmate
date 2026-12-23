@@ -72,7 +72,7 @@ You talk to the first mate, and it does the juggling.
 ## What it may touch
 
 - The first mate reads your projects; crewmates make the changes, each in a worktree.
-- It never merges a pull request without your word, unless you turn on `+yolo` for that project.
+- It never merges a pull request without your word, unless you turn on `+yolo` for that project or grant `/autopilot`.
 - By default everything runs on your computer, with the agents and subscriptions you already have.
 
 There is no app to install: this repository is the product, a folder of instructions, skills and scripts your agent follows.

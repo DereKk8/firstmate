@@ -72,7 +72,7 @@ Tú hablas con el primer oficial y él coordina el trabajo.
 ## A qué puede acceder
 
 - El primer oficial lee tus proyectos; los miembros de la tripulación hacen los cambios, cada uno en su árbol de trabajo.
-- No fusiona una solicitud de cambios sin tu autorización, salvo que actives `+yolo` para ese proyecto.
+- No fusiona una solicitud de cambios sin tu autorización, salvo que actives `+yolo` para ese proyecto o concedas `/autopilot`.
 - De forma predeterminada, todo se ejecuta en tu equipo, con los agentes y las suscripciones que ya tienes.
 
 No hay ninguna aplicación que instalar: este repositorio es el producto, una carpeta de instrucciones, habilidades y scripts que sigue tu agente.

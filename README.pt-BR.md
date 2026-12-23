@@ -72,7 +72,7 @@ Você conversa com o imediato, e ele coordena o trabalho.
 ## O que pode acessar
 
 - O imediato lê seus projetos; os integrantes da equipe fazem as mudanças, cada um em sua própria árvore de trabalho.
-- Ele nunca faz merge de um pull request sem sua autorização, a menos que você ative `+yolo` no projeto.
+- Ele nunca faz merge de um pull request sem sua autorização, a menos que você ative `+yolo` no projeto ou conceda `/autopilot`.
 - Por padrão, tudo roda no seu computador, com os agentes e as assinaturas que você já tem.
 
 Não há aplicativo para instalar: este repositório é o produto, uma pasta de instruções, habilidades e scripts que seu agente segue.

@@ -72,7 +72,7 @@ Vous parlez au second, qui coordonne le travail.
 ## À quoi firstmate peut accéder
 
 - Le second lit vos projets ; les membres de l’équipage effectuent les modifications, chacun dans un arbre de travail.
-- Il ne fusionne jamais de pull request sans votre accord, sauf si vous activez `+yolo` pour ce projet.
+- Il ne fusionne jamais de pull request sans votre accord, sauf si vous activez `+yolo` pour ce projet ou accordez `/autopilot`.
 - Par défaut, tout s’exécute sur votre ordinateur avec les agents et abonnements dont vous disposez déjà.
 
 Il n’y a pas d’application à installer : ce dépôt est le produit, un dossier d’instructions, de compétences et de scripts que votre agent suit.

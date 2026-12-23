@@ -41,3 +41,10 @@ bin/fm-merge-content-check.sh 37a9b1287de675de6b3153b0eefcc2a58a029363 \
 | `tests/fm-backend-herdr.test.sh` | `test_capture_calls_pane_read`, `test_capture_works_around_small_lines_bug` | Upstream replacement: `test_capture_caps_recent_read_to_viewport_rows`, `test_capture_falls_back_to_visible_after_empty_small_recent_read`, and `test_capture_falls_back_when_viewport_unavailable` (#8491). |
 | `tests/fm-backend.test.sh` | `_backend_source_hermes_helper_condition` | Upstream removal (#8396); no caller remains. |
 | `tests/fm-composer-lib.test.sh` | `test_dialog_note_skips_the_match_when_no_sink_is_set` | Upstream removal with `fm_composer_note_blocking_dialog` (#8938). |
+
+## Deliberate fork differences
+
+`README.md` and its 11 localized copies differ from upstream in one sentence, the merge-authority statement under "What it may touch".
+Upstream names `+yolo` as the only exception to asking before a pull request merge.
+This fork also names an active `/autopilot` grant, because hard rule 2 in `AGENTS.md` allows both.
+Keep the `/autopilot` exception in all 12 files when a later upstream merge changes that sentence.
