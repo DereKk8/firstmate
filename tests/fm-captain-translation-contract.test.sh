@@ -18,6 +18,7 @@ FMX="$ROOT/.agents/skills/fmx-respond/SKILL.md"
 UPDATE="$ROOT/.agents/skills/updatefirstmate/SKILL.md"
 AHOY="$ROOT/.agents/skills/ahoy/SKILL.md"
 README="$ROOT/README.md"
+CONFIG="$ROOT/docs/configuration.md"
 
 section_9() {
   awk '
@@ -161,10 +162,10 @@ test_ahoy_is_an_internal_user_invocable_skill() {
 }
 
 test_ahoy_readme_uses_cross_harness_convention() {
-  assert_grep 'Claude and grok use the slash form shown here; codex uses the same names with `$`' "$README" \
-    "README lost the cross-harness slash and dollar convention"
+  assert_grep 'Claude and grok use the slash form shown here; codex uses the same names with `$`' "$CONFIG" \
+    "docs/configuration.md lost the cross-harness slash and dollar convention"
   assert_grep '| `/ahoy`' "$README" "README built-in skills table does not list /ahoy"
-  pass "README lists ahoy under the shared cross-harness invocation convention"
+  pass "README lists ahoy and docs/configuration.md owns the shared cross-harness invocation convention"
 }
 
 test_ahoy_owns_only_the_visible_session_recap() {
