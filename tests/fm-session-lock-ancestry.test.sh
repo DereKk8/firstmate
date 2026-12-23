@@ -1354,7 +1354,7 @@ expect_phase_foreign() {  # <dir> <n> <expected-arms> <owner-pid> <label>
 }
 
 test_e2e_background_session_keeps_its_lock_across_a_recycled_chain() {
-  local dir frontend daemon ptyhost spare i
+  local dir frontend daemon ptyhost ptyhost_parent spare i
   dir="$TMP_ROOT/e2e-background-session"
   make_background_session_home "$dir"
   env -u CLAUDE_CODE_SESSION_ID -u CLAUDE_PID \
@@ -1380,15 +1380,20 @@ test_e2e_background_session_keeps_its_lock_across_a_recycled_chain() {
   grep -qx "$frontend" "$dir/state/phase-1/ancestry" || fail "the healthy chain did not reach the front-end"
   expect_phase_owned "$dir" 1 2 "$frontend" "healthy chain"
 
-  # Recycle the bridge: the daemon ends, the pty-host is reparented to init, and
-  # the front-end that holds the lock stays alive.
+  # Recycle the bridge: the daemon ends, the pty-host is reparented, and
+  # the front-end that holds the lock stays alive. The adopter is init or the
+  # nearest subreaper, such as `systemd --user` on a Linux desktop. An empty
+  # parent means the pty-host died.
   kill -TERM "$daemon"
   i=0
-  while [ "$i" -lt 200 ] && { kill -0 "$daemon" 2>/dev/null || [ "$(ps -o ppid= -p "$ptyhost" 2>/dev/null | tr -d ' ')" != 1 ]; }; do
+  ptyhost_parent=$daemon
+  while [ "$i" -lt 200 ] && { kill -0 "$daemon" 2>/dev/null || [ "$ptyhost_parent" = "$daemon" ]; }; do
     sleep 0.05
     i=$((i + 1))
+    ptyhost_parent=$(ps -o ppid= -p "$ptyhost" 2>/dev/null | tr -d ' ')
   done
-  [ "$(ps -o ppid= -p "$ptyhost" 2>/dev/null | tr -d ' ')" = 1 ] || fail "the pty-host was not reparented to init after the daemon ended"
+  { [ -n "$ptyhost_parent" ] && [ "$ptyhost_parent" != "$daemon" ]; } \
+    || fail "the pty-host was not reparented after the daemon ended (parent: ${ptyhost_parent:-none})"
   kill -0 "$frontend" 2>/dev/null || fail "the front-end died with the daemon, so the recycled case cannot be exercised"
 
   # Phases 2-4: before the spare proves anything, a different id, the right id
