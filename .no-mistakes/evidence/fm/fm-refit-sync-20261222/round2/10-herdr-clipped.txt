@@ -1,0 +1,133 @@
+### adversarial: the doorbell's opening followed by the operator's own words
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.SePsPK/home/state/lab-hd.inbox/001.msg and the watcher will re-ring
+[exit 0]
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ : Firstmate instruction waiting: do not send, my note
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:sonnet/low  tokens:97.0k  ctx:19%
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+state/lab-hd.inbox/001.msg
+
+### the exact doorbell, unsubmitted, wrapped at 120 columns
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-hd.inbox' steering inbox, read and act on
+  each in numeric order, then mv each into its handled/.
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:sonnet/low  tokens:97.0k  ctx:19%
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+[exit 0]
+state/lab-hd.inbox/handled/002.msg
+state/lab-hd.inbox/handled/001.msg
+  open captain decisions, and logged the done status. My steering inbox is empty, so I am now waiting for steering
+  messages. I changed no code and ran no Herdr commands.
+✻ Baked for 9s · done 9:01 PM
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-hd.inbox' steering inbox, read and act on
+  each in numeric order, then mv each into its handled/.
+  Ran 2 shell commands
+● GUAVA
+  LYCHEE
+✻ Cooked for 3s · done 9:01 PM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:sonnet/low  tokens:97.6k  ctx:20%
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent
+
+### pane is now 24 columns by 39 rows; the exact doorbell typed, unsubmitted; wrapped over nine rows
+  X"/*.msg in your
+  'lab-hd.inbox'
+  steering inbox, read
+  and act on each in
+  numeric order, then
+  mv each into its
+  handled/.
+────────────────────────
+  model:sonnet/low  t…
+  ⏵⏵ bypass
+/tmp/fm-lab.SePsPK/base: recognised as our doorbell
+/tmp/fm-lab.SePsPK/projects/firstmate: recognised as our doorbell
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+[exit 0]
+state/lab-hd.inbox/handled/003.msg
+state/lab-hd.inbox/handled/002.msg
+state/lab-hd.inbox/handled/001.msg
+  instruction waiting:
+  list "$FM_TASK_INBOX"
+  /*.msg in your
+  'lab-hd.inbox'
+  steering inbox, read
+  and act on each in
+  numeric order, then
+  mv each into its
+  handled/.
+  Ran 2 shell commands
+● PAPAYA
+✻ Cooked for 3s · done
+  9:02 PM
+────────────────────────
+❯
+────────────────────────
+  model:sonnet/low  t…
+  ⏵⏵ bypass      · ← …
+
+### pane cut to 24x14: Claude hides 7 rows of the doorbell behind a '↓ 7 more' marker
+────────────────────────
+❯ : Firstmate
+  instruction waiting:
+  list "$FM_TASK_INBO
+─── ↓ 7 more ───────────
+  model:sonnet/low  t…
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.SePsPK/home/state/lab-hd.inbox/004.msg and the watcher will re-ring
+[exit 0]
+────────────────────────
+❯ : Firstmate
+  instruction waiting:
+  list "$FM_TASK_INBO
+─── ↓ 7 more ───────────
+  model:sonnet/low  t…
+state/lab-hd.inbox/004.msg
+(boundary: hidden text cannot be proven ours, so nothing was pressed and 004.msg stays on record)
+
+### 24x39 pane: only the first part of the doorbell reached the composer (typed here as a cut-short delivery), unsubmitted
+────────────────────────
+❯ : Firstmate
+  instruction waiting:
+  list "$FM_TASK_INBO
+  X"/*.msg
+────────────────────────
+  model:sonnet/low  t…
+  ⏵⏵ bypass
+/tmp/fm-lab.SePsPK/base: NOT recognised (every later ring is skipped)
+/tmp/fm-lab.SePsPK/projects/firstmate: recognised as our doorbell
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+[exit 0]
+state/lab-hd.inbox/handled/001.msg
+state/lab-hd.inbox/handled/002.msg
+state/lab-hd.inbox/handled/003.msg
+state/lab-hd.inbox/handled/004.msg
+state/lab-hd.inbox/handled/005.msg
+state/lab-hd.inbox/handled/006.msg
+  9:02 PM
+❯ : Firstmate
+  instruction waiting:
+  list "$FM_TASK_INBOX"
+  /*.msg
+  Ran 2 shell commands
+● QUINCE
+  KUMQUAT
+  KUMQUAT
+✻ Cooked for 3s · done
+  9:04 PM
+────────────────────────
+❯
+────────────────────────
+  model:sonnet/low  t…
+  ⏵⏵ bypass      · ← …

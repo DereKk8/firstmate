@@ -1,0 +1,11 @@
+# IMAP server: local TCP listener that accepts and never answers
+mail: poll did not finish within the 6s budget
+[.env budget 6] exit=0
+mail: poll did not finish within the 9s budget
+[env 9 beats .env 6] exit=0
+mail: poll did not finish within the 15s budget; FM_MAIL_CHECK_BUDGET=soon is not a whole number from 5 to 25; polling on the 15s budget
+[.env budget 'soon' (invalid)] exit=0
+mail: poll did not finish within the 6s budget
+[.env budget 6] elapsed=6028ms
+mail: poll did not finish within the 9s budget
+[env 9 beats .env 6] elapsed=9025ms

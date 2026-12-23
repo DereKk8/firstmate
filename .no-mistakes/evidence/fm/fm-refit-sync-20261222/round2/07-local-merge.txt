@@ -1,0 +1,42 @@
+## worker report
+done [at=1797991198]: ready in branch fm/lab-ship
+main before: f791b112 no-mistakes(test): Accept any adopter of orphaned pty-host in test
+0378d48b Add lab note file
+f791b112 no-mistakes(test): Accept any adopter of orphaned pty-host in test
+## fm-merge-local before the ready report was accepted
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: missing or malformed local done head for task lab-ship; report readiness before approval
+[exit 1]
+main: f791b112 no-mistakes(test): Accept any adopter of orphaned pty-host in test
+## fm-teardown while the work is unlanded
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+REFUSED: local-only worktree /tmp/fm-lab.SePsPK/treehouse/.treehouse/firstmate-65b99b/2/firstmate has work not yet merged into main and not on any remote.
+commits not yet on main:
+0378d48b Add lab note file
+Merge the branch into local main first (bin/fm-merge-local.sh after the captain approves), or push to a fork/remote, or get the captain's explicit OK to discard, then --force.
+[exit 1]
+## firstmate reads the ready report
+state: done · source: status-log · ready in branch fm/lab-ship
+[exit 0]
+local_done_head=0378d48b210c200fea5d76788c912f58857a324c
+## fm-merge-local
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+merged fm/lab-ship into local main (f791b11299be133ae4646f5fb92544910629e762 -> 0378d48b) in /tmp/fm-lab.SePsPK/projects/firstmate
+[exit 0]
+main after: 0378d48b Add lab note file
+hello from the lab
+leftover merge locks: 0
+## teardown
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+teardown: reaping leaked worktree process group for lab-ship: 2927304
+teardown: force-killing leaked worktree process group for lab-ship: 2927304
+🌳 Worktree returned to pool.
+teardown lab-ship complete (window primary:fm-lab-ship, worktree /tmp/fm-lab.SePsPK/treehouse/.treehouse/firstmate-65b99b/2/firstmate)
+Backlog: lab-ship just finished (this home keeps no markdown backlog at /tmp/fm-lab.SePsPK/home/data/backlog.md). Update /tmp/fm-lab.SePsPK/home/data/backlog.md - move lab-ship to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+[exit 0]
+ls: cannot access '/tmp/fm-lab.SePsPK/home/state/lab-ship.meta': No such file or directory
+zsh
+drv
+fm-lab-sc

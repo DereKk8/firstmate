@@ -1,0 +1,13 @@
+ok - shared primary scope is inert for task workers and active for the primary session
+ok - claude command hooks are active in primary sessions and inert in task workers
+{}
+{}
+ok - codex command hooks are active in primary sessions and inert in task workers
+ok - cursor command hooks are active in primary sessions and inert in task workers
+ok - grok-cd command hooks are active in primary sessions and inert in task workers
+ok - grok-pretool command hooks are active in primary sessions and inert in task workers
+ok - grok-sessionstart command hooks are active in primary sessions and inert in task workers
+ok - grok-turnend command hooks are active in primary sessions and inert in task workers
+ok - Cursor hook stdout excludes login profile output
+ok - OpenCode primary plugins are active in primary sessions and inert in task workers
+ok - Pi and omp primary extensions are active in primary sessions and inert in task workers

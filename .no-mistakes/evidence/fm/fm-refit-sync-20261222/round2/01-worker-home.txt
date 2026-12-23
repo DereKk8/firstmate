@@ -1,0 +1,10 @@
+# shared tmux server's global environment points at another home on purpose:
+FM_HOME=/tmp/fm-lab.SePsPK/wrong-home
+# what the real Claude worker's Bash tool saw (its own report):
+## Unedited output
+```
+FM_HOME=/tmp/fm-lab.SePsPK/home
+FM_TASK_ID=lab-sc
+FM_TASK_INBOX=/tmp/fm-lab.SePsPK/home/state/lab-sc.inbox
+/tmp/fm-lab.SePsPK/treehouse/.treehouse/firstmate-65b99b/1/firstmate
+# files in the other home:

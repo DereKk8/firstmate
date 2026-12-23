@@ -1,0 +1,13 @@
+ok - section 9 owns the positive captain-facing translation contract
+ok - scout remains allowed in private captain chat
+ok - compressed safety labels require concrete plain renderings
+ok - section 9 maps high-risk internal vocabulary families
+ok - captain chat rejects verbatim internal evidence while private reports stay precise
+ok - routine no-action response is exact and scoped to its event
+ok - outward-facing skill handoffs point to the section 9 owner
+ok - skills cross-reference section 9 instead of duplicating the mapping list
+ok - ahoy is internal, user-invocable, and absent from public skills
+ok - README lists ahoy and docs/configuration.md owns the shared cross-harness invocation convention
+ok - ahoy delegates first-message fallback and keeps later recaps visible-session-only
+ok - ahoy adds visibly open decisions without changing the ordinary recap boundary
+ok - ahoy: one canonical owner constructs typed operational input for every Firstmate-controlled user-role producer

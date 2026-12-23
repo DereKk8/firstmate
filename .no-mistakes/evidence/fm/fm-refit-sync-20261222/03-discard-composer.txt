@@ -1,0 +1,26 @@
+### draft typed, then plain exit
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome
+error: task lab-sc2's composer visibly holds pending text; refusing to type the /exit exit command because it would concatenate onto that text. Clear or submit the pending text, or pass --discard-composer to delete it, then retry 'exit'
+[exit 1]
+zsh zsh
+drv zsh
+fm-lab-sc2 claude
+❯ half-typed draft that is not work
+### adversarial: interrupt --discard-composer
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome
+error: --discard-composer applies to 'exit' and 'relaunch' only
+[exit 1]
+### exit --discard-composer
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome
+fm-control: discarding lab-sc2's pending composer text: half-typed draft that is not work
+stopped lab-sc2 harness=claude backend=tmux endpoint=primary:fm-lab-sc2 worktree=/tmp/fm-lab.2UhBNt/treehouse/.treehouse/firstmate-afa8c4/1/firstmate
+[exit 0]
+zsh zsh
+drv zsh
+fm-lab-sc2 zsh
+➜  firstmate git:(04180bd2) export FM_TASK_ID=lab-sc2
+➜  firstmate git:(04180bd2) export FM_HOME='/tmp/fm-lab.2UhBNt/projects/firstmate/labhome'
+➜  firstmate git:(04180bd2) . '/tmp/fm-lab-sc2+a924cc707f6096039977f84988074d446edc8667fa97fc8aa90d20031b05c29d/launch.s1797990323.1598544.32663.sh'
+Resume this session with:
+claude --resume 4b481436-35a4-43b2-999c-678bffdae3d6
+➜  firstmate git:(04180bd2)

@@ -1,0 +1,8 @@
+### composer holds a near-copy of the doorbell that names a different inbox
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.SePsPK/home/state/lab-sc.inbox/001.msg and the watcher will re-ring
+[exit 0]
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'state' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+/tmp/fm-lab.SePsPK/home/state/lab-sc.inbox/001.msg

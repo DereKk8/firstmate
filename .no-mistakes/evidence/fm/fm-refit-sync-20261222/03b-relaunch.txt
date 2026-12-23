@@ -1,0 +1,5 @@
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+relaunched lab-sc2 harness=claude from=claude model=haiku effort=low backend=tmux endpoint=primary:fm-lab-sc2 worktree=/tmp/fm-lab.2UhBNt/treehouse/.treehouse/firstmate-afa8c4/1/firstmate
+[exit 0]

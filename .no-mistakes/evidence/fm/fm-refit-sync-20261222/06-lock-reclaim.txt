@@ -1,0 +1,19 @@
+lock names id 1902911: kill -0 rc=0, Tgid=1902898 (process 1902898), ps names: ''
+## same check on the pre-merge code (8a905b96)
+/tmp/fm-lab.2UhBNt/base verdict=unreadable
+. verdict=dead
+## real Claude primary started in this home; its SessionStart hook ran the session start
+lock now: 1903800 = claude          ~/.local/share/mise/installs/clau
+home-summary.json .host-mirror.jsonl .inactive-outcome-reconcile .lock .lock-session .session-start-agents-baseline .session-start-complete .startup-network.report .startup-network.status .startup-network.timings terminal-outcomes .trace-context-effective .wake-queue 
+ ▐▛███▛█   Claude Code v2.1.356
+▝▜██████▀  Haiku 5.5 with low effort · Claude Max
+ ▝▝   ▝▝   /tmp/fm-lab.2UhBNt/projects/firstmate
+❯ Say only: aye captain. Do not run any tool.
+● ◆ Acknowledged
+  Aye captain.
+✻ Cooked for 3s · done 8:48 PM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:haiku/low  tokens:65.3k  ctx:13%  branch:main
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent

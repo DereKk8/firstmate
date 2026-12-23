@@ -1,0 +1,8 @@
+# shared tmux server global env (deliberately another home)
+FM_HOME=/tmp/fm-lab.2UhBNt/wrong-home
+# what the real Claude worker's Bash tool saw
+FM_HOME=/tmp/fm-lab.2UhBNt/projects/firstmate/labhome
+FM_TASK_ID=lab-sc2
+FM_TASK_INBOX=/tmp/fm-lab.2UhBNt/projects/firstmate/labhome/state/lab-sc2.inbox
+/tmp/fm-lab.2UhBNt/treehouse/.treehouse/firstmate-afa8c4/1/firstmate
+# files in the other home:

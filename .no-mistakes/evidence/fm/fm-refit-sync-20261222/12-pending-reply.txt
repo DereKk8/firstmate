@@ -1,0 +1,12 @@
+## pre-merge
+175:fm_pending_reply_new_id() {
+188:fm_pending_reply_corr_token() {  # <corr_id>
+193:fm_pending_reply_extract_corr() {  # <text>
+fm_pending_reply_new_id (no openssl, no shasum) -> ''
+fm_pending_reply_new_id (no openssl, no shasum) -> ''
+## merged
+199:fm_pending_reply_new_id() {
+216:fm_pending_reply_corr_token() {  # <corr_id>
+221:fm_pending_reply_extract_corr() {  # <text>
+fm_pending_reply_new_id (no openssl, no shasum) -> 'a9073487952f08bd'
+fm_pending_reply_new_id (no openssl, no shasum) -> '4f51fc3a0b108504'

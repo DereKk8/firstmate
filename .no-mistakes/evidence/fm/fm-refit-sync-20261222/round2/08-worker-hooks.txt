@@ -1,0 +1,21 @@
+## worker panes ran real Claude in this checkout; session-start files in their home:
+none
+## primary home (06-lock-reclaim, no FM_TASK_ID): session-start files:
+.host-mirror.jsonl
+.lock
+.session-start-agents-baseline
+.session-start-complete
+.startup-network.report
+.startup-network.status
+.startup-network.timings
+## /tmp/fm-lab.SePsPK/base: tracked arm guard on 'bin/fm-watch.sh &' with FM_TASK_ID=''
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny"},"systemMessage":"[watcher-direct] bin/fm-watch.sh must not be run directly; arm the watcher with bin/fm-watch-arm.sh or run bin/fm-watch-checkpoint.sh instead"}
+rc=2
+## /tmp/fm-lab.SePsPK/base: tracked arm guard on 'bin/fm-watch.sh &' with FM_TASK_ID='lab-sc'
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny"},"systemMessage":"[watcher-direct] bin/fm-watch.sh must not be run directly; arm the watcher with bin/fm-watch-arm.sh or run bin/fm-watch-checkpoint.sh instead"}
+rc=2
+## /tmp/fm-lab.SePsPK/projects/firstmate: tracked arm guard on 'bin/fm-watch.sh &' with FM_TASK_ID=''
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny"},"systemMessage":"[watcher-direct] bin/fm-watch.sh must not be run directly; arm the watcher with bin/fm-watch-arm.sh or run bin/fm-watch-checkpoint.sh instead"}
+rc=2
+## /tmp/fm-lab.SePsPK/projects/firstmate: tracked arm guard on 'bin/fm-watch.sh &' with FM_TASK_ID='lab-sc'
+rc=0

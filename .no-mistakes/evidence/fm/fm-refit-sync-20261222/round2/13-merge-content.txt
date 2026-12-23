@@ -1,0 +1,9 @@
+merge parents of 37a9b128: 8a905b96 ed7ea46a
+upstream head ed7ea46a is contained in HEAD
+fork base 8a905b96 is contained in HEAD
+upstream commits missing from HEAD: 0
+incoming upstream commits: 93
+conflict markers: 0 files
+
+## content check with the approved removals recorded in integration-report.md
+[exit 0]

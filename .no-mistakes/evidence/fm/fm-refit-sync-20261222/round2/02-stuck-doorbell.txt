@@ -1,0 +1,33 @@
+### BEFORE: our doorbell typed, never submitted
+                                                                                                                                                                          ctrl+y to paste deleted text
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-sc.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:sonnet/low  tokens:97.0k  ctx:19%
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+### fm-send
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.SePsPK/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+[exit 0]
+### AFTER: inbox
+state/lab-sc.inbox/handled/002.msg
+state/lab-sc.inbox/handled/001.msg
+### AFTER: pane
+● ◆ Shell environment report finished
+  The report is written to /tmp/fm-lab.SePsPK/home/data/lab-sc/report.md, and I appended the done status line. My Bash tool printed this:
+  FM_HOME=/tmp/fm-lab.SePsPK/home
+  FM_TASK_ID=lab-sc
+  FM_TASK_INBOX=/tmp/fm-lab.SePsPK/home/state/lab-sc.inbox
+  /tmp/fm-lab.SePsPK/treehouse/.treehouse/firstmate-65b99b/1/firstmate
+  I did not judge whether the values are right, as the task said. I changed no code. The completion check passed with no open decisions, and my steering inbox had no messages.
+✻ Cogitated for 14s · done 9:00 PM · 3 messages hidden (/focus to show)
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-sc.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+  Ran 2 shell commands
+● PINEAPPLE
+  MANGO
+✻ Brewed for 3s · done 9:00 PM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:sonnet/low  tokens:97.6k  ctx:20%
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent

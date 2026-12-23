@@ -1,0 +1,3 @@
+ok - --help exits 0 and prints usage
+ok - no args exits 2
+not ok - known content-loss merge must exit 1, got 2

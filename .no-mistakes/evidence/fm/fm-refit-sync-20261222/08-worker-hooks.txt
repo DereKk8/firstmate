@@ -1,0 +1,16 @@
+## worker home state (task pane): session-start files:
+none
+## primary home state (no FM_TASK_ID): session-start files:
+.host-mirror.jsonl
+.lock
+.lock-session
+.session-start-agents-baseline
+.session-start-complete
+.startup-network.report
+.startup-network.status
+.startup-network.timings
+## tracked PreToolUse hook on 'bin/fm-watch.sh &' with FM_TASK_ID=''
+{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny"},"systemMessage":"[watcher-direct] bin/fm-watch.sh must not be run directly; arm the watcher with bin/fm-watch-arm.sh or run bin/fm-watch-checkpoint.sh instead"}
+rc=2
+## tracked PreToolUse hook on 'bin/fm-watch.sh &' with FM_TASK_ID='lab-sc2'
+rc=0

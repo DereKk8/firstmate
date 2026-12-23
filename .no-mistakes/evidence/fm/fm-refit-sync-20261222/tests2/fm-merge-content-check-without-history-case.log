@@ -1,0 +1,14 @@
+ok - --help exits 0 and prints usage
+ok - no args exits 2
+ok - non-merge commit ref exits 2
+ok - synthetic clean merge (foo/bar both kept) exits 0
+ok - allowance must match an actual content-loss finding
+ok - synthetic dropped function is detected (exit 1)
+ok - empty and whitespace-only rationales are rejected
+ok - valid path-specific rationale suppresses findings for that exact path
+ok - missing, duplicate, and extra allowance records are rejected
+ok - detects content dropped from a parent-identical file by the merge result
+ok - detects every named item in a file deleted by the merge
+ok - detects plain and exported .mjs function declarations
+ok - committed whitespace fails and clean committed merge passes the merge-aware check
+ok - non-commit object ref exits 2 with a controlled error

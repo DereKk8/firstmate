@@ -1,0 +1,18 @@
+## queue one wake, guard before any drain
+append rc=0
+●  After draining queued wakes, watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+## drain presents it
+rc=0
+1797990475	1	signal	demo	signal: demo.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 1 --recovery-generation 1882081.1797990475.YPHI0q
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+demo done [at=1797990475]: demo
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+## guard after presentation (must not say drain)
+NOTICE: 1 presented wake row(s) await acknowledgement - finish handling them, then run the WAKE_ACK_REQUIRED command the drain printed; if this conversation did not see them, run bin/fm-wake-drain.sh to present them again.
+## another session takes over: rows it never saw
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+## acknowledge, then guard
+queue bytes: 0
+(end)

@@ -1,0 +1,10 @@
+# local TCP listener that accepts and never answers; synthetic credentials
+subcommand: 'check'
+mail: poll did not finish within the 15s budget
+[PRE-MERGE .env budget 6] exit=0 elapsed=15027ms
+mail: poll did not finish within the 6s budget
+[merged .env budget 6] exit=0 elapsed=6031ms
+mail: poll did not finish within the 9s budget
+[merged environment 9 beats .env 6] exit=0 elapsed=9027ms
+mail: poll did not finish within the 15s budget; FM_MAIL_CHECK_BUDGET=soon is not a whole number from 5 to 25; polling on the 15s budget
+[merged .env budget 'soon'] exit=0 elapsed=15030ms

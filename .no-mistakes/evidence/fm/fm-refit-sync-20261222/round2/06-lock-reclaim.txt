@@ -1,0 +1,17 @@
+lock names id 3255125: kill -0 rc=0, Tgid: 3255123 (it is a thread of process 3255123)
+/tmp/fm-lab.SePsPK/base: reclaim BLOCKED (verdict unreadable)
+/tmp/fm-lab.SePsPK/projects/firstmate: reclaim allowed (verdict dead)
+## a real Claude primary started in this home; its session-start hook ran
+lock now: 3256627 = claude          ~/.local/share/mise/installs/claude/latest/claude --model sonne
+session-start files: home-summary.json .host-mirror.jsonl .inactive-outcome-reconcile .lock .lock-session .session-start-agents-baseline .session-start-complete .startup-network.report .startup-network.status .startup-network.timings terminal-outcomes .trace-context-effective .wake-queue 
+ ▐▛███▛█   Claude Code v2.1.356
+▝▜██████▀  Sonnet 5.6 with low effort · Claude Max
+ ▝▝   ▝▝   /tmp/fm-lab.SePsPK/projects/firstmate
+❯ Say only: aye captain. Do not run any tool.
+● aye captain
+✻ Churned for 1s · done 9:00 PM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:sonnet/low  tokens:65.0k  ctx:13%  branch:main
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent

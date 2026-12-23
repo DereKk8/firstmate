@@ -1,0 +1,30 @@
+### BEFORE: doorbell typed, never submitted
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-sc2.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:haiku/low  tokens:99.3k  ctx:20%
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+### fm-send
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+[exit 0]
+### AFTER: inbox files
+state/lab-sc2.inbox/handled/002.msg
+state/lab-sc2.inbox/handled/001.msg
+### AFTER: pane
+  - Ran the captain-hold completion gate with --none. It returned complete: lab-sc2 captain-call inventory reviewed with exit 0.
+  Ordering deviation: I appended the done status line before running the completion gate. The brief asks for the gate first. The gate passed afterward, so the inventory is attested. The status line
+  reached firstmate before the attestation existed, so treat the completion as valid only with the attestation in place.
+✻ Churned for 21s · done 8:45 PM · 3 messages hidden (/focus to show)
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-sc2.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+  Read 2 files, listed 1 directory, ran 1 shell command
+● PINEAPPLE
+  MANGO
+  Both steering messages are handled and acknowledged. I read them in numeric order and replied with each word as instructed. I then moved 001.msg and 002.msg into handled/. No .msg files remain in
+  the inbox.
+✻ Cogitated for 6s · done 8:47 PM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:haiku/low  tokens:100.7k  ctx:20%
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 1 agent

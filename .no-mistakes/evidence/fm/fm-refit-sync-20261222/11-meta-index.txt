@@ -1,0 +1,6 @@
+## pre-merge 8a905b96
+indexed lookup: bravo.meta
+full scan:      alpha.meta
+## merged head
+indexed lookup: alpha.meta
+full scan:      alpha.meta

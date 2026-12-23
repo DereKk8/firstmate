@@ -1,0 +1,32 @@
+######## /tmp/fm-lab.SePsPK/base
+append rc=0
+## guard before drain
+●  After draining queued wakes, watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+## drain
+1797991128	1	signal	demo	signal: demo.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 1 --recovery-generation 3105440.1797991128.wg9Dpu
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+demo done [at=1797991128]: demo
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+## guard after rows were presented
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+## acknowledge
+rc=0 queue bytes: 0
+## guard
+(end)
+######## /tmp/fm-lab.SePsPK/projects/firstmate
+append rc=0
+## guard before drain
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+## drain
+1797991130	1	signal	demo	signal: demo.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 1 --recovery-generation 3109654.1797991130.Hpv7x8
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+## guard after rows were presented
+NOTICE: 1 presented wake row(s) await acknowledgement - finish handling them, then run the WAKE_ACK_REQUIRED command the drain printed; if this conversation did not see them, run bin/fm-wake-drain.sh to present them again.
+## acknowledge
+rc=0 queue bytes: 0
+## guard
+(end)

@@ -1,0 +1,131 @@
+### adversarial: doorbell head followed by the operator's own words
+  Read 1 file
+● READY
+✻ Cooked for 4s · done 8:49 PM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ : Firstmate instruction waiting: do not send, my note
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:haiku/low  tokens:91.9k  ctx:18%
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd
+fm-send: doorbell skipped (composer visibly holds pending text); the steer is durably recorded at /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/state/lab-hd.inbox/001.msg and the watcher will re-ring
+[exit 0]
+  Read 1 file
+● READY
+✻ Cooked for 4s · done 8:49 PM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ : Firstmate instruction waiting: do not send, my note
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:haiku/low  tokens:91.9k  ctx:18%
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+/tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/state/lab-hd.inbox/001.msg
+
+### the exact doorbell, unsubmitted, wrapped over two rows (120 columns)
+  '/tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/state/operational-inbox/1797990560-c1ac817459c53f68.msg' and handle
+  its contents as Firstmate operational input.
+  Read 1 file
+● READY
+✻ Cooked for 4s · done 8:49 PM
+                                                                                          ctrl+y to paste deleted text
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-hd.inbox' steering inbox, read and act on
+  each in numeric order, then mv each into its handled/.
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:haiku/low  tokens:91.9k  ctx:18%
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+[exit 0]
+state/lab-hd.inbox/handled/002.msg
+state/lab-hd.inbox/handled/001.msg
+● READY
+✻ Cooked for 4s · done 8:49 PM
+❯ : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'lab-hd.inbox' steering inbox, read and act on
+  each in numeric order, then mv each into its handled/.
+  Moving handled inbox messages into handled directory
+  ⎿  $ mv '/tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/state/lab-hd.inbox/001.msg'
+     '/tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/state/lab-hd.inbox/handled/' && mv
+     '/tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/state/lab-hd.inbox/002.msg'
+     '/tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/sta…
+✽ Transmogrifying… (6s · ↓ 876 tokens · thought for 1s)
+  ⎿  Tip: Use /memory to view and manage Claude memory
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  model:haiku/low  tokens:93.3k  ctx:19%
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · esc to interrupt · ← 1 agent
+
+### viewer attached: pane is really {"height":10,"width":24,"x":0,"y":0}; exact doorbell typed, unsubmitted; Claude clips it
+  output that both files
+  landed there.
+✻ Baked for 6s · done
+  8:50 PM
+─── ↑ 7 more ───────────
+  numeric order, then
+  mv each into its
+  handled/.
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+fm-send: doorbell did not reach fm-lab-clip-2012801-4054:w1:p2; the steer is durably recorded at /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd/state/lab-hd.inbox/003.msg and the watcher will re-ring
+[exit 0]
+state/lab-hd.inbox/003.msg
+  output that both files
+  landed there.
+✻ Baked for 6s · done
+  8:50 PM
+─── ↑ 7 more ───────────
+  numeric order, then
+  mv each into its
+  handled/.
+(boundary: with the doorbell's first words scrolled out of view, Firstmate pressed nothing and kept 003.msg on record)
+
+### pane now {"height":39,"width":24,"x":0,"y":0}; clipped doorbell, unsubmitted
+  8:50 PM
+  ctrl+y to paste del…
+────────────────────────
+❯ : Firstmate
+  instruction waiting:
+  list "$FM_TASK_INBO
+  X"/*.msg
+────────────────────────
+  model:haiku/low  to…
+  ⏵⏵ bypass
+pre-merge 8a905b96: NOT recognised (every later ring is skipped)
+merged head:        recognised as our doorbell
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-hd
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+[exit 0]
+state/lab-hd.inbox/handled/001.msg
+state/lab-hd.inbox/handled/002.msg
+state/lab-hd.inbox/handled/003.msg
+state/lab-hd.inbox/handled/004.msg
+  directory after the
+  move, so I cannot
+  confirm from this
+  output that both files
+  landed there.
+✻ Baked for 6s · done
+  8:50 PM
+❯ : Firstmate
+  instruction waiting:
+  list "$FM_TASK_INBOX"
+  /*.msg
+  Searched for 1
+  pattern, read 2 files,
+  ran 1 shell command
+● GUAVA
+  LYCHEE
+  Messages 003 and 004
+  are handled and moved
+  into handled/. The
+  inbox has no pending
+  .msg files, and
+  handled/ now holds 001
+  through 004.
+✻ Brewed for 6s · done
+  8:51 PM
+────────────────────────
+❯
+────────────────────────
+  model:haiku/low  to…
+  ⏵⏵ bypass      · ← …

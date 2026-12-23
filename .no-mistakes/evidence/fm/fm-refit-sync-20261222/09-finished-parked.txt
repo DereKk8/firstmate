@@ -1,0 +1,13 @@
+# real bin/fm-watch.sh over a real, finished, idle Claude worker; each redraw is a terminal resize
+crew state: state: done · source: status-log · Worker shell sees FM_HOME=/tmp/fm-lab.2UhBNt/projects/firstmate/labhome; report written.
+## switch absent
+redraw 1: stale: primary:fm-lab-sc2
+(watcher exited rc=0)
+redraw 2: stale: primary:fm-lab-sc2
+(watcher exited rc=0)
+## config/finished-parked-stale-bound present
+redraw 3 (first sight under the bound): stale: primary:fm-lab-sc2
+(watcher exited rc=0)
+redraw 4: (no wake in 9s)
+triage log:
+[2026-12-22T20:51:16-0500] absorbed stale (finished and parked: crew state done from status-log, busy-state idle claude-hook, no open decision or blocker, no visible background work, first sight of this record already surfaced): primary:fm-lab-sc2

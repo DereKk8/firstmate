@@ -1,0 +1,49 @@
+## worker report
+done [at=1797990525]: ready in branch fm/lab-ship
+main before: 04180bd2 no-mistakes(document): Correct local-only landing branch in Gerrit doc
+ef240071 Add lab note
+04180bd2 no-mistakes(document): Correct local-only landing branch in Gerrit doc
+## fm-merge-local
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+error: missing or malformed local done head for task lab-ship; report readiness before approval
+[exit 1]
+main after: 04180bd2 no-mistakes(document): Correct local-only landing branch in Gerrit doc
+cat: /tmp/fm-lab.2UhBNt/projects/firstmate/lab-note.txt: No such file or directory
+(no leftover locks above)
+## teardown of landed work
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-ship
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+REFUSED: local-only worktree /tmp/fm-lab.2UhBNt/treehouse/.treehouse/firstmate-afa8c4/2/firstmate has work not yet merged into main and not on any remote.
+commits not yet on main:
+ef240071 Add lab note
+Merge the branch into local main first (bin/fm-merge-local.sh after the captain approves), or push to a fork/remote, or get the captain's explicit OK to discard, then --force.
+[exit 1]
+zsh drv fm-lab-sc2 prim fm-lab-ship 
+## (the refusals above are the guards: no accepted ready report yet, then unlanded work)
+## firstmate reads the ready report
+state: done · source: status-log · ready in branch fm/lab-ship
+[exit 0]
+local_done_head=ef240071e34d02b77fd6a5d830cbb47d20207122
+## fm-merge-local
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+merged fm/lab-ship into local main (04180bd209a2cc20ba101cc7d59258b957f9863c -> ef240071) in /tmp/fm-lab.2UhBNt/projects/firstmate
+[exit 0]
+main after: ef240071 Add lab note
+hello from the lab
+## teardown
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-ship
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+teardown: reaping leaked worktree process group for lab-ship: 1931642
+teardown: force-killing leaked worktree process group for lab-ship: 1931642
+🌳 Worktree returned to pool.
+teardown lab-ship complete (window primary:fm-lab-ship, worktree /tmp/fm-lab.2UhBNt/treehouse/.treehouse/firstmate-afa8c4/2/firstmate)
+Backlog: lab-ship just finished (this home keeps no markdown backlog at /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-ship/data/backlog.md). Update /tmp/fm-lab.2UhBNt/projects/firstmate/labhome-ship/data/backlog.md - move lab-ship to Done, 
+[exit 0]
+ls: cannot access '/tmp/fm-lab.2UhBNt/projects/firstmate/labhome-ship/state/lab-ship.meta': No such file or directory
+zsh drv fm-lab-sc2 prim 

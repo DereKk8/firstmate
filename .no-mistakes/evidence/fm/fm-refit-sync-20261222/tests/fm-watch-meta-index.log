@@ -1,0 +1,9 @@
+ok - indexed lookups match the full scan, including last-value and first-meta order
+ok - an earlier meta created after the build wins over the cached hit
+ok - an earlier meta written in the stamp's mtime tick wins over the cached hit
+ok - an earlier meta older than the stamp wins over the cached hit
+ok - the index falls back to the scan for rewritten, removed, new, and foreign records
+ok - removing an earlier meta keeps later cached hits
+ok - a cached lookup costs a linear pass over the records
+ok - an indexed hit answers without reading any other meta
+ok - a watcher exit leaves no index stamp

@@ -1,0 +1,12 @@
+## /tmp/fm-lab.SePsPK/base - alpha.meta added after the index was built, mtime same-tick
+indexed lookup: alpha.meta
+full scan:      alpha.meta
+## /tmp/fm-lab.SePsPK/base - alpha.meta added after the index was built, mtime rounded-down
+indexed lookup: bravo.meta
+full scan:      alpha.meta
+## /tmp/fm-lab.SePsPK/projects/firstmate - alpha.meta added after the index was built, mtime same-tick
+indexed lookup: alpha.meta
+full scan:      alpha.meta
+## /tmp/fm-lab.SePsPK/projects/firstmate - alpha.meta added after the index was built, mtime rounded-down
+indexed lookup: alpha.meta
+full scan:      alpha.meta
