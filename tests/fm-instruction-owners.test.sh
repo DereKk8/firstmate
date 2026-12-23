@@ -58,7 +58,7 @@ test_refactor_review_owner_is_internal_and_one_shot() {
   count=$(grep -Fc -- '- `refactor-review` -' "$AGENTS")
   [ "$count" -eq 1 ] || fail "refactor-review must have exactly one AGENTS.md trigger entry, found $count"
   assert_grep 'one-shot and never automatic' "$AGENTS" "refactor-review trigger must reject automatic invocation"
-  assert_grep '/refactor-review' "$ROOT/README.md" "README must expose refactor-review"
+  assert_grep '/refactor-review' "$CONFIG" "docs/configuration.md must expose refactor-review"
   assert_grep '"path": ".agents/skills/refactor-review/SKILL.md"' "$ROOT/docs/documentation-audiences.json" \
     "documentation inventory must classify refactor-review"
   assert_absent "$ROOT/skills/refactor-review" \
